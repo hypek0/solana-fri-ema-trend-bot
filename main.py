@@ -1,4 +1,4 @@
-# EMA trend following on hourly Solana bars.
+# EMA trend-following Solana paper trader with short-cycle rebalancing and a drawdown guard.
 """Deterministic paper-trading strategy for the bars-replay protocol."""
 
 import json
